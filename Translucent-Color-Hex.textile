@@ -1,5 +1,3 @@
-Translucent Color Hex
-
 Android uses Hex ARGB values, which are formatted as #AARRGGBB. That first pair of letters, the AA, represent the Alpha Channel. You must convert your decimal opacity values to a Hexdecimal value. Here are the steps:
 
 Alpha Hex Value Process
